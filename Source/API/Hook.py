@@ -1,0 +1,4 @@
+class Hook:
+    pass
+
+

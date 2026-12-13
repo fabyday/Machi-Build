@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "machibuild"
+version = "0.1.0"
+
+[project.scripts]
+machi = "machibuild.Main:main"
+
+[tool.setuptools]
+package-dir = {machibuild = "Source"}
+packages = [
+    "machibuild",
+    "machibuild.API",
+    "machibuild.Backend",
+    "machibuild.Backend.CMake"
+]
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["machibuild", "machibuild.*"]
